@@ -1,6 +1,11 @@
 # demo
 
-Published in azure container app
-.NET backend
-React frontend
-PostgreSQL database
+**Architecture:** Clean Architecture
+
+**Frontend:** React
+
+**Backend:** ASP.NET Core
+
+**Database:** PostgreSQL
+
+**Hosting:** Azure Container Apps
